@@ -14,6 +14,7 @@
 |---|---|
 | [WooCommerce](https://github.com/01pay-io/woocommerce-crypto-payment-gateway) | WooCommerce 6.0+, WordPress 5.8+, PHP 7.4+ |
 | [PrestaShop](https://github.com/01pay-io/prestashop-crypto-payment-gateway) | PrestaShop 1.7.8, 8 and 9, PHP 7.4+ |
+| [Magento 2](https://github.com/01pay-io/magento-2-crypto-payment-gateway) | Magento Open Source 2.4 and Mage-OS, PHP 8.1+ |
 | [OpenCart](https://github.com/01pay-io/opencart-crypto-payment-gateway) | OpenCart 4 |
 | [Easy Digital Downloads](https://github.com/01pay-io/easy-digital-downloads-crypto-payment-gateway) | Easy Digital Downloads 3, PHP 7.4+ |
 | [Paid Memberships Pro](https://github.com/01pay-io/paid-memberships-pro-crypto-payment-gateway) | Paid Memberships Pro 3, PHP 7.4+ |
