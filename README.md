@@ -27,7 +27,7 @@
 | [WISECP](https://github.com/01pay-io/wisecp-crypto-payment-gateway) | WISECP, PHP 7.4+ |
 | [Blesta](https://github.com/01pay-io/blesta-crypto-payment-gateway) | Blesta 5+, PHP 7.4+ |
 | [FOSSBilling](https://github.com/01pay-io/fossbilling-crypto-payment-gateway) | FOSSBilling 0.8 |
-| [Paymenter](https://github.com/01pay-io/paymenter-crypto-payment-gateway) | Paymenter with prices in USD |
+| [Paymenter](https://github.com/01pay-io/paymenter-crypto-payment-gateway) | Paymenter |
 
 **Forums and game servers**
 
@@ -35,7 +35,7 @@
 |---|---|
 | [XenForo](https://github.com/01pay-io/xenforo-crypto-payment-gateway) | XenForo 2.2 and 2.3, PHP 7.4+ |
 | [Invision Community](https://github.com/01pay-io/invision-community-crypto-payment-gateway) | Invision Community 4.7 with Commerce |
-| [Azuriom](https://github.com/01pay-io/azuriom-crypto-payment-gateway) | Azuriom with the Shop plugin, currency USD |
+| [Azuriom](https://github.com/01pay-io/azuriom-crypto-payment-gateway) | Azuriom with the Shop plugin |
 
 ## SDKs, bots and tools
 
